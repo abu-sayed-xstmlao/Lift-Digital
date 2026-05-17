@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lift Digital Marketing</title>
+    <meta name="description" content="Premium digital marketing services for brands that want to grow faster.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="nav-wrap container">
+            <a class="brand" href="#home">Lift</a>
+            <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <nav class="main-nav">
+                <a href="#services">Services</a>
+                <a href="#work">Work</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+
+        <div class="hero container" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">Digital Growth Agency</p>
+                <h1>Marketing that turns clicks into loyal customers.</h1>
+                <p class="hero-text">We deliver strategic campaigns, branded experiences, and measurable digital
+                    performance for ambitious brands.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Book a Strategy Call</a>
+                    <a href="#services" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <div class="stat-card">
+                    <span class="stat-value">+320%</span>
+                    <span class="stat-label">Average lead growth</span>
+                </div>
+                <div class="feature-card">
+                    <h2>Integrated campaigns</h2>
+                    <p>Social, content, email, and paid media crafted for conversion.</p>
+                </div>
+                <div class="feature-card accent">
+                    <h2>Creative storytelling</h2>
+                    <p>Bold messaging that amplifies your brand voice online.</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="section" id="services">
+            <div class="container section-head">
+                <p class="eyebrow">What we do</p>
+                <h2>Digital marketing services built for modern brands.</h2>
+            </div>
+            <div class="cards-grid container">
+                <article class="service-card">
+                    <div class="icon">📈</div>
+                    <h3>Performance Marketing</h3>
+                    <p>Maximize ROI with paid search, social ads, and conversion optimization.</p>
+                </article>
+                <article class="service-card">
+                    <div class="icon">💡</div>
+                    <h3>Brand Strategy</h3>
+                    <p>Position your brand with memorable storytelling and messaging frameworks.</p>
+                </article>
+                <article class="service-card">
+                    <div class="icon">✍️</div>
+                    <h3>Content & SEO</h3>
+                    <p>Build organic visibility with content that ranks and engages your audience.</p>
+                </article>
+                <article class="service-card">
+                    <div class="icon">🤝</div>
+                    <h3>Customer Growth</h3>
+                    <p>Create loyalty with email journeys, retention funnels, and smart automation.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section split-section" id="work">
+            <div class="container split-grid">
+                <div class="split-copy">
+                    <p class="eyebrow">Featured work</p>
+                    <h2>Campaigns that drive awareness and revenue.</h2>
+                    <p>From launch strategies to scaling campaigns, our work helps brands attract the right customers
+                        and keep them coming back.</p>
+                    <ul class="feature-list">
+                        <li>Multichannel campaign planning</li>
+                        <li>Landing pages optimized for conversion</li>
+                        <li>Data-driven optimization every week</li>
+                    </ul>
+                </div>
+                <div class="split-image">
+                    <div class="showcase-card">
+                        <p class="card-eyebrow">Case study</p>
+                        <h3>Luxury skincare growth</h3>
+                        <p>30% increase in qualified leads with a refreshed social and email funnel.</p>
+                        <div class="metrics-row">
+                            <div><strong>3.5x</strong><span>ROAS</span></div>
+                            <div><strong>58%</strong><span>CTR boosting</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials" id="testimonials">
+            <div class="container section-head">
+                <p class="eyebrow">Trusted by leaders</p>
+                <h2>We help brands build momentum with measurable campaigns.</h2>
+            </div>
+            <div class="testimonial-grid container">
+                <blockquote class="testimonial-card">
+                    <p>“Lift helped us scale our digital spend while improving lead quality. Their team is strategic and
+                        fast.”</p>
+                    <footer>— Aisha Khan, Head of Marketing</footer>
+                </blockquote>
+                <blockquote class="testimonial-card">
+                    <p>“Our traffic doubled in 60 days, and we finally have a marketing partner who understands our
+                        audience.”</p>
+                    <footer>— Michael Trent, Founder</footer>
+                </blockquote>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow">Let’s collaborate</p>
+                    <h2>Ready to launch your next digital marketing push?</h2>
+                    <p>Tell us about your goals and we’ll craft a custom growth plan with clear milestones and
+                        measurable KPIs.</p>
+                </div>
+                <form class="contact-form" action="#" onsubmit="return handleContactSubmit(event)">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="you@example.com" required>
+                    </label>
+                    <label>
+                        Message
+                        <textarea name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2>Lift</h2>
+                <p>Digital marketing for ambitious brands.</p>
+            </div>
+            <p>© 2026 Lift Digital. Crafted for performance, creativity, and growth.</p>
+        </div>
+    </footer>
+
+    <script src="controls.js"></script>
+</body>
+
+</html>
